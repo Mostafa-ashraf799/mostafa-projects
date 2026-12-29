@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="دليل تفاعلي لمستودعات مصطفى العامة على GitHub."
+    />
+    <meta name="theme-color" content="#0b1020" />
+    <title>مشاريع مصطفى — دليل المستودعات</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="./favicon.svg"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <div class="page-glow page-glow-one" aria-hidden="true"></div>
+    <div class="page-glow page-glow-two" aria-hidden="true"></div>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="مشاريع مصطفى - الرئيسية">
+        <span class="brand-mark" aria-hidden="true">م</span>
+        <span>مستودعات <strong>مصطفى</strong></span>
+      </a>
+      <a
+        class="profile-link"
+        href="https://github.com/Mostafa-ashraf799"
+        target="_blank"
+        rel="noreferrer"
+      >
+        <span>ملفي على GitHub</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="M7 17 17 7M8 7h9v9"
+            fill="none"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="1.8"
+          />
+        </svg>
+      </a>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="live-dot"></span> معرض المشاريع</div>
+          <h1>كل فكرة لها <span>مستودع.</span></h1>
+          <p>
+            مكان واحد تستكشف منه مشاريعي وتجربتي في الذكاء الاصطناعي، تطبيقات
+            الويب، الأدوات، وغيرهم.
+          </p>
+          <a class="hero-button" href="#projects">
+            اكتشف المشاريع
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M12 5v14m0 0 6-6m-6 6-6-6"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.8"
+              />
+            </svg>
+          </a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="hero-orb">
+            <span class="orb-spark">✳</span>
+            <span class="orb-core">MA</span>
+          </div>
+          <span class="float-tag tag-ai">AI / ML</span>
+          <span class="float-tag tag-web">WEB</span>
+          <span class="float-tag tag-code">&lt;/&gt;</span>
+        </div>
+        <div class="hero-bottom">
+          <span>أفكار تتحول إلى منتجات</span>
+          <span class="hero-line"></span>
+          <span>مصنوعة بشغف، وتكبر باستمرار</span>
+        </div>
+      </section>
+
+      <section class="stats" aria-label="ملخص المستودعات">
+        <div class="stat-card">
+          <span class="stat-label">مستودع عام</span>
+          <strong id="repo-count">—</strong>
+          <span class="stat-note">مشروع متاح للاستكشاف</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">لغات برمجة</span>
+          <strong id="language-count">—</strong>
+          <span class="stat-note">تقنيات مختلفة وتجارب متنوعة</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">نجوم GitHub</span>
+          <strong id="star-count">—</strong>
+          <span class="stat-note">تقدير مجتمع المطورين</span>
+        </div>
+        <div class="stat-card stat-note-card">
+          <span class="stat-spark" aria-hidden="true">✳</span>
+          <span class="stat-note-title">رحلة مستمرة</span>
+          <span class="stat-note">كل مستودع يحكي حكاية فكرة جديدة.</span>
+        </div>
+      </section>
+
+      <section class="projects-section" id="projects">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow section-eyebrow">استكشف الأعمال</div>
+            <h2>المشاريع <span>والمستودعات</span></h2>
+          </div>
+          <p>ابحث، صفّي، واكتشف تفاصيل كل مشروع.</p>
+        </div>
+
+        <div class="controls">
+          <label class="search-box">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle
+                cx="10.8"
+                cy="10.8"
+                r="6.8"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+              />
+              <path
+                d="m16 16 4 4"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-width="1.7"
+              />
+            </svg>
+            <input
+              id="search"
+              type="search"
+              placeholder="ابحث باسم المشروع أو وصفه..."
+              autocomplete="off"
+              aria-label="ابحث في المستودعات"
+            />
+            <kbd>/</kbd>
+          </label>
+          <label class="sort-box">
+            <span>الترتيب:</span>
+            <select id="sort" aria-label="ترتيب المستودعات">
+              <option value="updated">الأحدث تحديثًا</option>
+              <option value="stars">الأكثر نجومًا</option>
+              <option value="name">الاسم أبجديًا</option>
+            </select>
+          </label>
+        </div>
+
+        <nav class="filters" id="filters" aria-label="تصفية حسب نوع المشروع">
+          <button class="filter-chip active" type="button" data-filter="all">
+            الكل <span class="filter-count" data-count="all">—</span>
+          </button>
+          <button class="filter-chip" type="button" data-filter="ai">
+            ذكاء اصطناعي <span class="filter-count" data-count="ai">—</span>
+          </button>
+          <button class="filter-chip" type="button" data-filter="web">
+            ويب <span class="filter-count" data-count="web">—</span>
+          </button>
+          <button class="filter-chip" type="button" data-filter="apps">
+            تطبيقات <span class="filter-count" data-count="apps">—</span>
+          </button>
+          <button class="filter-chip" type="button" data-filter="tools">
+            أدوات <span class="filter-count" data-count="tools">—</span>
+          </button>
+          <button class="filter-chip" type="button" data-filter="other">
+            أخرى <span class="filter-count" data-count="other">—</span>
+          </button>
+        </nav>
+
+        <div class="results-line">
+          <p id="results-count" aria-live="polite">جاري تحميل المشاريع...</p>
+          <span class="public-note">
+            <span class="lock-icon" aria-hidden="true">◈</span>
+            المستودعات العامة فقط
+          </span>
+        </div>
+
+        <div class="repo-grid" id="repo-grid" aria-live="polite"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <span aria-hidden="true">⌕</span>
+          <h3>ما لقيناش نتائج</h3>
+          <p>جرّب كلمة بحث تانية أو غيّر التصنيف.</p>
+        </div>
+        <div class="error-state" id="error-state" hidden>
+          <h3>تعذر تحميل قائمة المستودعات</h3>
+          <p>أعد تحميل الصفحة للمحاولة مرة أخرى.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a class="brand footer-brand" href="#" aria-label="العودة للأعلى">
+        <span class="brand-mark" aria-hidden="true">م</span>
+        <span>مستودعات <strong>مصطفى</strong></span>
+      </a>
+      <span>صُنع بشغف <span class="heart">♥</span> وبُني على GitHub</span>
+      <a href="https://github.com/Mostafa-ashraf799" target="_blank" rel="noreferrer">
+        Mostafa-ashraf799
+      </a>
+    </footer>
+  </body>
+</html>
